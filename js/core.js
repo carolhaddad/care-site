@@ -106,15 +106,17 @@ let S = {
   prevTheme: null,
   reviews: [
     {
-      n: "Marina, mãe do Davi",
+      n: "Ritamaria, musicoterapeuta voltada à inclusão",
       r: 5,
-      t: "A rotina visual reduziu muito as crises da manhã.",
+      t: "Trabalho lindo e muito importante.",
     },
-    { n: "Prof. Carlos", r: 5, t: "Os alunos adoram o jogo sem punição." },
+    { n: "Avaliador 1", 
+      r: 5, 
+      t: "Avaliação em andamento" },
     {
-      n: "Ana, terapeuta ocupacional",
+      n: "Avaliador 2",
       r: 5,
-      t: "CAA fácil de personalizar. Quero mais temas!",
+      t: "Avaliação em andamento",
     },
   ],
   stories: [],
@@ -124,13 +126,8 @@ let S = {
   stTab: "read",
   fromEd: false,
 };
-const MANUAL_URL =
-  ""; /* link ou caminho do manual (ex.: "manual-care.pdf" ou link do Drive) */
-const DRIVE_VIDEO_ID =
-  ""; /* cole aqui o ID do vídeo do Drive (…/file/d/ID/view) */
-S.vid = DRIVE_VIDEO_ID
-  ? "https://drive.google.com/file/d/" + DRIVE_VIDEO_ID + "/preview"
-  : "";
+const MANUAL_URL =  'https://drive.google.com/file/d/1_oxom4r2ACFuCu-CqwiN0kKDw4M-W2Te/view?usp=sharing'
+S.vid = "https://drive.google.com/file/d/1Ekvb5EYmSRDiEnSuBenezYrbSkTW59aP/preview"
 const FIL = {
   Protanopia: "url(#protanopia)",
   Deuteranopia: "url(#deuteranopia)",
@@ -417,7 +414,6 @@ Object.assign(window, {
   MODES,
   S,
   MANUAL_URL,
-  DRIVE_VIDEO_ID,
   FIL,
   SCN,
   em,
